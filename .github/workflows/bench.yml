@@ -228,7 +228,7 @@ jobs:
       run: .github/scripts/bench-comment.sh > "$RUNNER_TEMP/comment.md"
 
     # Creates the comment, or updates the one with the same header on the next pushes.
-    - uses: marocchino/sticky-pull-request-comment@v3
+    - uses: marocchino/sticky-pull-request-comment@v4.0.0
       if: github.event_name == 'pull_request'
       with:
         header: benchmarks
