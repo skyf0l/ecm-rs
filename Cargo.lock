@@ -435,9 +435,9 @@ dependencies = [
 
 [[package]]
 name = "gmp-mpfr-sys"
-version = "1.7.1"
+version = "1.7.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7db155b537cb791b133341f99f68371d86ee7fa4c79aacfbc376d72d23c70531"
+checksum = "9ccedb3765adcd0183f2c4f39d9c9aae658907dd2b0bf29aedb07c66924763db"
 dependencies = [
  "libc",
  "windows-sys 0.61.2",
